@@ -1,0 +1,13 @@
+# Ignore virtual environment
+venv/
+
+# Ignore environment variables
+.env
+
+# Ignore compiled files
+_pycache_/
+*.pyc
+
+# Ignore OS or editor files
+.DS_Store
+.vscode/
